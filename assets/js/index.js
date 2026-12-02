@@ -5,7 +5,7 @@ import { hexToString } from "./colors.js";
 import { renderCarouselView } from "./carousel.js";
 
 const deckTemplate = document.querySelector("#deck-template");
-const decksList = document.querySelector(".decks__list");
+const decksList = document.querySelector(".gallery__list");
 
 const homeSection = document.querySelector("#home");
 const notFoundSection = document.querySelector("#not-found");
@@ -20,25 +20,25 @@ function renderHomeView() {
 
 function createDeckEl(item) {
   const deckEl = deckTemplate.content
-    .querySelector(".deck-card")
+    .querySelector(".card")
     .cloneNode(true);
 
-  const deckTitleEl = deckEl.querySelector(".deck__titles");
+  const deckTitleEl = deckEl.querySelector(".card__titles");
   deckTitleEl.textContent = item.name;
 
-  const deckCountEl = deckEl.querySelector(".deck__count");
+  const deckCountEl = deckEl.querySelector(".card__count");
   deckCountEl.textContent = `${item.cards.length} cards`;
 
-  const deckLinkEl = deckEl.querySelector(".deck__link");
+  const deckLinkEl = deckEl.querySelector(".card__link");
   deckLinkEl.href = `#carousel/${item.id}`;
 
-  const deleteBtn = deckEl.querySelector(".deck__delete-btn");
+  const deleteBtn = deckEl.querySelector(".card__delete-btn");
   deleteBtn.addEventListener("click", () => {
     deckEl.remove();
   });
 
   const colorName = hexToString(item.color);
-  deckEl.classList.add(`deck-card_color_${colorName}`);
+  deckEl.classList.add(`card_color_${colorName}`);
 
   return deckEl;
 }
