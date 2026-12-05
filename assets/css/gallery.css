@@ -6,6 +6,17 @@
   line-height: 1.2;
 }
 
+.gallery__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.gallery__heading .gallery__title {
+  margin-bottom: 0;
+}
+
 .gallery__list {
   margin: 0;
   padding: 0;
@@ -31,4 +42,19 @@
   cursor: pointer;
   background-color: #c5c5c5;
   text-decoration-color: #1a1a1a;
+}
+
+.gallery__practice-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 20px;
+  background-color: #d9d9d9;
+  color: #1a1a1a;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.gallery__practice-btn:hover {
+  background-color: #c5c5c5;
 }

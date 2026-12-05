@@ -49,58 +49,46 @@
                 </div>
               </li>
             </template>
-            <!-- Existing deck template -->
-            <template id="card-template">
-              <li class="card card_color_green">
-                <h3 class="card__titles">Title</h3>
-                <div class="card__row">
-                  <button
-                    type="button"
-                    class="card__flip-btn"
-                    aria-label="flip the flashcard"
-                  >
-                    Flip
-                  </button>
-                  <button class="card__delete-btn" type="button">
-                    <img
-                      class="card__delete-icon"
-                      src="./assets/images/delete.svg"
-                      alt="delete deck"
-                    />
-                  </button>
-                </div>
-              </li>
-            </template>
           </ul>
           <button class="gallery__new-card-btn">+ New Deck</button>
         </div>
       </section>
-      <!-- Existing home section -->
-      <section id="deck-view" class="gallery">
+      <section id="deck-view" class="gallery" style="display: none">
         <div class="gallery__heading">
           <h2 class="gallery__title">My Decks</h2>
           <button type="button" class="gallery__practice-btn">Practice</button>
         </div>
         <div class="wrapping-row">
           <ul class="gallery__list wrapping-row__display-contents">
-            <template id="deck-template">
+            <template id="card-template">
               <li class="card card_color_green">
-                <a class="card__link" href="#"></a>
                 <h3 class="card__titles"></h3>
                 <div class="card__row">
-                  <p class="card__count">cards</p>
+                  <button
+                    type="button"
+                    class="card__flip-btn"
+                    aria-label="Show answer"
+                  >
+                    <img
+                      class="card__flip-icon"
+                      src="./assets/images/flip.svg"
+                      alt=""
+                    />
+                  </button>
                   <button class="card__delete-btn" type="button">
                     <img
                       class="card__delete-icon"
                       src="./assets/images/delete.svg"
-                      alt="delete deck"
+                      alt="delete flashcard"
                     />
                   </button>
                 </div>
               </li>
             </template>
           </ul>
-          <button class="gallery__new-flashcard-btn">+ New Flashcard</button>
+          <button class="gallery__new-card-btn gallery__new-flashcard-btn">
+            + New Flashcard
+          </button>
         </div>
       </section>
 
