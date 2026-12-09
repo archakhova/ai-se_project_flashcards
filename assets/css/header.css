@@ -12,6 +12,7 @@
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
+  box-sizing: border-box;
 }
 
 .header__title {
@@ -19,4 +20,20 @@
   font-size: 24px;
   letter-spacing: -0.24px;
   margin: 0;
+}
+
+@media screen and (max-width: 393px) {
+  .header__link {
+    font-size: 20px;
+  }
+
+  .header {
+    padding: 20px;
+    height: 64px;
+  }
+
+  .header__title {
+    font-size: 20px;
+    line-height: 100%;
+  }
 }

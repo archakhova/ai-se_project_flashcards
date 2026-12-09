@@ -8,6 +8,7 @@
   flex-direction: column;
   min-height: 100vh;
   box-sizing: border-box;
+  font-family: "inter", Arial, sans-serif;
 }
 
 .page__main-content {
@@ -18,4 +19,16 @@
 
 .page__main-content_location_carousel {
   margin-top: 106px;
+}
+
+@media screen and (max-width: 393px) {
+  .page {
+    padding: 0;
+  }
+
+  .page__main-content {
+    padding: 0 20px;
+    box-sizing: border-box;
+    margin-top: 20px;
+  }
 }

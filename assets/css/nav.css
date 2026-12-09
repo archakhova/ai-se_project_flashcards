@@ -21,3 +21,9 @@
 .nav__link:hover {
   text-decoration: underline;
 }
+
+@media screen and (max-width: 393px) {
+  .nav__links {
+    align-items: center;
+  }
+}
