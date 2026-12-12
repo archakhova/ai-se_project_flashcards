@@ -1,5 +1,6 @@
 @media screen and (max-width: 805px) {
-  .gallery__new-card-btn {
+  .gallery__new-card-btn,
+  .gallery__practice-btn {
     box-sizing: border-box;
     position: fixed;
     bottom: 75px;
@@ -7,12 +8,8 @@
     line-height: 18px;
     border-radius: 8px;
     padding: 12px 16px 14px;
-    width: calc(100% - 40px);
-    max-width: 353px;
     aspect-ratio: auto;
     height: auto;
-    left: 0;
-    right: 0;
     margin: 0 auto;
     z-index: 2;
     background-color: black;
@@ -38,5 +35,29 @@
     z-index: 2;
     bottom: 20px;
     left: 20px;
+  }
+
+  .gallery__new-card-btn {
+    width: calc(100% - 40px);
+    max-width: 353px;
+    left: 0;
+    right: 0;
+    background-color: #cccccccc;
+    color: #1a1a1a80;
+  }
+
+  .gallery__practice-btn {
+    max-width: 170px;
+    position: fixed;
+    right: 20.5px;
+    width: calc(50% - 6px - 20.5px);
+  }
+
+  .gallery__new-card-btn_location_deck-view {
+    max-width: 170px;
+    position: fixed;
+    left: 20.5px;
+    width: calc(50% - 6px - 20.5px);
+    margin: 0;
   }
 }
