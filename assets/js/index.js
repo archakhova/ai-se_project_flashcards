@@ -6,6 +6,7 @@ import { renderCarouselView } from "./carousel.js";
 
 import { renderDeckView } from "./deck-view.js";
 
+const page = document.querySelector(".page");
 const deckTemplate = document.querySelector("#deck-template");
 const decksList = document.querySelector(".gallery__list");
 
@@ -19,6 +20,7 @@ const mainContent = document.querySelector(".page__main-content");
 let currentDeck = null;
 
 function renderHomeView() {
+  page.classList.remove("page_no-mobile-bar");
   homeSection.style.display = "block";
   deckViewSection.style.display = "none";
   notFoundSection.style.display = "none";
@@ -54,6 +56,7 @@ function renderDeckEl(item) {
 }
 
 function renderNotFoundView() {
+  page.classList.add("page_no-mobile-bar");
   homeSection.style.display = "none";
   deckViewSection.style.display = "none";
   carouselSection.style.display = "none";
@@ -99,6 +102,7 @@ function router() {
     notFoundSection.style.display = "none";
     mainContent.classList.add("page__main-content_location_carousel");
 
+    page.classList.add("page_no-mobile-bar");
     renderCarouselView(deck);
   } else {
     renderNotFoundView();

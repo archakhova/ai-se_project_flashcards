@@ -30,11 +30,19 @@
     z-index: 1;
   }
 
+  .page_no-mobile-bar::after {
+    display: none;
+  }
+
   .footer {
     position: fixed;
     z-index: 2;
     bottom: 20px;
     left: 20px;
+  }
+
+  .page_no-mobile-bar .footer {
+    position: static;
   }
 
   .gallery__new-card-btn {
@@ -59,5 +67,32 @@
     left: 20.5px;
     width: calc(50% - 6px - 20.5px);
     margin: 0;
+  }
+
+  .carousel__grid {
+    display: grid;
+    grid-template-areas:
+      "card card card"
+      "left flip right";
+  }
+
+  .carousel__card {
+    max-width: 353px;
+    grid-area: card;
+  }
+
+  .carousel__btn_type_left {
+    grid-area: left;
+    justify-self: start;
+  }
+
+  .carousel__btn_type_flip {
+    grid-area: flip;
+    justify-self: center;
+  }
+
+  .carousel__btn_type_right {
+    grid-area: right;
+    justify-self: end;
   }
 }

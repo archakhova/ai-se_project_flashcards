@@ -1,5 +1,6 @@
 import { hexToString } from "./colors.js";
 
+const page = document.querySelector(".page");
 const deckViewSection = document.querySelector("#deck-view");
 const cardTemplate = deckViewSection.querySelector("#card-template");
 const deckViewList = deckViewSection.querySelector(".gallery__list");
@@ -32,6 +33,7 @@ function createFlashcardEl(card, deck) {
 }
 
 function renderDeckView(deck) {
+  page.classList.remove("page_no-mobile-bar");
   deckViewTitle.textContent = deck.name;
   deckViewList.querySelectorAll(".card").forEach((cardEl) => {
     cardEl.remove();
