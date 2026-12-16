@@ -12,6 +12,8 @@ The app has several flashcard decks. Users can open a deck, move between cards, 
 - Flip cards to see the answers
 - Delete decks
 - Navigate between pages
+- View a 404 page for unknown routes or missing decks
+- Use the app on desktop, tablet, and mobile screens with a responsive layout
 
 ## Technologies
 
@@ -25,7 +27,7 @@ The app has several flashcard decks. Users can open a deck, move between cards, 
 2. Open the project folder in VS Code.
 3. Open `index.html` with Live Server.
 
-## Deployed Ste
+## Deployed Site
 
 Check out [Flashcard app](https://archakhova.github.io/ai-se_project_flashcards/) on GitHub Pages.
 
