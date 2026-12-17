@@ -19,7 +19,23 @@ const mainContent = document.querySelector(".page__main-content");
 
 let currentDeck = null;
 
+function showView(currentSection, display) {
+  const sections = [
+    homeSection,
+    deckViewSection,
+    notFoundSection,
+    carouselSection,
+  ];
+
+  sections.forEach((section) => {
+    section.style.display = "none";
+  });
+
+  currentSection.style.display = display;
+}
+
 function renderHomeView() {
+  showView(homeSection, "block");
   page.classList.remove("page_no-mobile-bar");
   homeSection.style.display = "block";
   deckViewSection.style.display = "none";
@@ -56,6 +72,7 @@ function renderDeckEl(item) {
 }
 
 function renderNotFoundView() {
+  showView(notFoundSection, "flex");
   page.classList.add("page_no-mobile-bar");
   homeSection.style.display = "none";
   deckViewSection.style.display = "none";
@@ -81,10 +98,7 @@ function router() {
 
     currentDeck = deck;
 
-    homeSection.style.display = "none";
-    deckViewSection.style.display = "block";
-    notFoundSection.style.display = "none";
-    carouselSection.style.display = "none";
+    showView(deckViewSection, "block");
     renderDeckView(deck);
   } else if (hash.startsWith("carousel/")) {
     const parts = hash.split("/");
@@ -96,10 +110,7 @@ function router() {
       return;
     }
 
-    homeSection.style.display = "none";
-    deckViewSection.style.display = "none";
-    carouselSection.style.display = "flex";
-    notFoundSection.style.display = "none";
+    showView(carouselSection, "flex");
     mainContent.classList.add("page__main-content_location_carousel");
 
     page.classList.add("page_no-mobile-bar");
