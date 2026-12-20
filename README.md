@@ -21,6 +21,11 @@ The app has several flashcard decks. Users can open a deck, move between cards, 
 - CSS
 - JavaScript
 
+## Project Pitch Video
+
+Check out [this video](https://drive.google.com/file/d/1noGncZaYF0CIPAQS4pJOsyA-ePrhAGo8/view?usp=sharing), where I describe my
+project and some challenges I faced while building it.
+
 ## How to Run
 
 1. Download the project.
