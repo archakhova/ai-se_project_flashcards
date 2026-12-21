@@ -6,7 +6,7 @@ import { renderCarouselView } from "./carousel.js";
 
 import { renderDeckView } from "./deck-view.js";
 
-import { currentDeckEl, modal } from "./modal.js";
+import { currentDeckEl, modal, openConfirmationModal } from "./modal.js";
 
 const page = document.querySelector(".page");
 const deckTemplate = document.querySelector("#deck-template");
@@ -59,8 +59,7 @@ function createDeckEl(item) {
 
   const deleteBtn = deckEl.querySelector(".card__delete-btn");
   deleteBtn.addEventListener("click", () => {
-    modal.classList.add("modal_visible");
-    currentDeckEl = deckEl;
+    openConfirmationModal(deckEl);
   });
 
   const colorName = hexToString(item.color);

@@ -14,3 +14,8 @@ confirmBtn.addEventListener("click", () => {
   modal.classList.remove("modal_visible");
   currentDeckEl = null;
 });
+
+export function openConfirmationModal(deckEl) {
+  currentDeckEl = deckEl;
+  modal.classList.add("modal_visible");
+}
