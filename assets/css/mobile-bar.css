@@ -77,7 +77,9 @@
   }
 
   .carousel__card {
-    max-width: 353px;
+    aspect-ratio: 353px / 205px;
+    width: 100%;
+    height: auto;
     grid-area: card;
   }
 
